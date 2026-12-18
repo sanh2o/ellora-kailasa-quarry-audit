@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator · Ellora Kailasa Quarry Audit</title>
+<meta name="description" content="Interactive quarry logistics, worker crowding, spoil haulage, and iron-chisel wear calculator for Ellora Kailasa Temple.">
+<link rel="canonical" href="https://sanh2o.github.io/ellora-kailasa-quarry-audit/calculator.html">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap calc">
+  <aside class="side card">
+    <div class="ctl"><label for="m">Monument preset</label><select id="m"></select></div>
+    <div id="params"></div>
+    <button id="reset" class="btn ghost" style="width:100%;margin-top:8px">Reset defaults</button>
+  </aside>
+  <section>
+    <div class="kicker">Quarry calculator</div>
+    <h1 id="title">Ellora Cave 16 · Kailasa</h1>
+    <p class="thesis" id="lede"></p>
+    <div id="kpis" class="kpis" style="margin:14px 0"></div>
+    <div class="grid g2">
+      <div class="card panel">
+        <h3>Daily crew vs. face packing limit</h3>
+        <div class="sub">Stonecutters needed vs. physical shoulder-room capacity, plus spoil haulers and blacksmiths.</div>
+        <div id="crew-chart"></div>
+      </div>
+      <div class="card panel">
+        <h3>Crowding ratio vs. project duration</h3>
+        <div class="sub">How long the excavation must take before active-face crowding drops below 1.0×.</div>
+        <div id="dur-chart"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/calc.js"></script>
+</body>
+</html>

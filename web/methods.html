@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods &amp; Sources · Ellora Kailasa Quarry Audit</title>
+<meta name="description" content="Equations, basalt rock properties, chisel rates, and primary sources for the Ellora Kailasa Quarry Audit.">
+<link rel="canonical" href="https://sanh2o.github.io/ellora-kailasa-quarry-audit/methods.html">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap doc">
+  <section class="hero">
+    <div class="kicker">Methods &amp; sources</div>
+    <h1>Equations &amp; parameter provenance</h1>
+    <p class="thesis">Every figure in this audit comes from <code>web/js/model.js</code> and <code>web/data/monuments.json</code>. Parameters tagged <span class="kind sourced">sourced</span> or <span class="kind reported">reported</span> come from published archaeological or geotechnical references; parameters tagged <span class="kind ours">ours</span> are explicit engineering assumptions you can vary in the calculator.</p>
+  </section>
+  <h2>Core equations</h2>
+  <div class="eq">V_excavated = L × W × ((d_front + d_rear)/2) × f_excavated × (1 − f_retained)
+M_tonnes    = V_excavated × ρ_basalt
+N_carvers   = (V_excavated / (years × workdays_yr)) / (chisel_cm3_hr × hours × shifts / 10⁶)
+Crowding    = N_carvers / ((bench_area_m2 / m2_per_worker) × shifts)
+T_min_years = Crowding × years</div>
+  <h2>Model parameters</h2>
+  <div class="tbl"><table><thead><tr><th>Key</th><th>Parameter</th><th class="n">Default</th><th class="n">Range</th><th>Kind</th><th>Basis</th></tr></thead><tbody id="param-rows"></tbody></table></div>
+  <h2>Primary sources</h2>
+  <div class="tbl"><table><thead><tr><th>Source</th><th>Coverage</th></tr></thead><tbody id="source-rows"></tbody></table></div>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/methods.js"></script>
+</body>
+</html>
