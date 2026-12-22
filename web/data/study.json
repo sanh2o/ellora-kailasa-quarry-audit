@@ -1,0 +1,67 @@
+{
+  "measured": {
+    "metres_per_unit": 7.557,
+    "fit_error_m": 0.42,
+    "court_volume_m3": 60918,
+    "forecourt_volume_m3": 7895,
+    "court_area_m2": 3860,
+    "spire_m": 25.7,
+    "back_wall_m": 31.9,
+    "back_y": 40.1,
+    "length_m": 86.1,
+    "floor_by_depth": {
+      "0": 1269,
+      "2": 1427,
+      "4": 1726,
+      "6": 2332,
+      "8": 2486,
+      "10": 2744,
+      "12": 2904,
+      "14": 2760,
+      "16": 2650,
+      "18": 2412,
+      "20": 2068,
+      "22": 1576,
+      "24": 1202,
+      "26": 938,
+      "28": 667,
+      "30": 454,
+      "32": 283,
+      "34": 148,
+      "36": 57,
+      "38": 22
+    }
+  },
+  "first_version": {
+    "volume_m3": 36126,
+    "mass_t": 102959,
+    "min_years": 101,
+    "carvers_that_fit": 242
+  },
+  "popular": {
+    "mass_t": 400000,
+    "years": 18
+  },
+  "sources": [
+    {
+      "label": "3D scan, “Ellora Caves | India”, GSXNet",
+      "url": "https://doi.org/10.5281/zenodo.10269303",
+      "detail": "CC BY 4.0. Used for the shape and volume of the court."
+    },
+    {
+      "label": "Fergusson & Burgess, The Cave Temples of India, 1880",
+      "url": "https://archive.org/details/the-cave-temples",
+      "detail": "Pages 449 to 461 and Plate LXXXI. Used for the plan, the scale and the 107 ft back wall."
+    },
+    {
+      "label": "Engelbach, The Aswân Obelisk, 1922",
+      "url": "https://gutenberg.org/ebooks/59320",
+      "detail": "Trial of pounding granite with stone balls. Used for the slow end of the range."
+    },
+    {
+      "label": "Kailasa Temple, Ellora, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+      "detail": "Dates of Krishna I, about 756 to 773, and Dhavalikar’s 1982 estimate. A secondary source; the paper itself has not been read."
+    }
+  ]
+}

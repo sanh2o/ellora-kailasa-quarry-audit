@@ -1,10 +1,10 @@
-id,name,scenario,years,volume_m3,mass_tonnes,daily_tonnes,req_carvers,max_carvers_day,crowding_ratio,min_feasible_years,req_haulers,iron_tonnes,verdict
-kailasa_asi,Kailasa · ASI prism,claimed_18yr,18,36126,102959,20.1,1354,242,5.60,100.9,36,15.2,crowding-blocked
-kailasa_asi,Kailasa · ASI prism,alt_50yr,50,36126,102959,7.2,488,242,2.02,100.9,13,15.2,crowding-blocked
-kailasa_400k,Kailasa · 400k t claim,claimed_18yr,18,92117,267139,52.1,3453,242,14.29,257.2,95,38.7,crowding-blocked
-kailasa_400k,Kailasa · 400k t claim,alt_80yr,80,92117,267139,11.7,777,242,3.22,257.2,21,38.7,crowding-blocked
-bete_giyorgis,Lalibela · Bete Giyorgis,claimed_24yr,24,4680,9594,1.4,61,70,0.87,20.9,3,2.0,tight-packing
-pancha_rathas,Mamallapuram Rathas,claimed_30yr,30,1685,4634,0.5,45,127,0.35,10.6,1,0.7,feasible
-pancha_rathas,Mamallapuram Rathas,alt_40yr,40,1685,4634,0.4,34,127,0.27,10.6,1,0.7,feasible
-ajanta_cave1,Ajanta Vihara,claimed_15yr,15,4879,13905,3.3,219,53,4.12,61.7,6,2.0,crowding-blocked
-ajanta_cave1,Ajanta Vihara,alt_20yr,20,4879,13905,2.4,165,53,3.09,61.7,4,2.0,crowding-blocked
+Rate,Litres per carver per day,Floor per carver (m²),Years,Average carvers,Litres a day needed for 18 years,Kilograms a day needed for 18 years
+Ground to dust,5,4,91.5,460,25,72
+What 18 years needs,38,4,12.0,460,25,72
+Dhavalikar’s assumption,113,4,4.0,460,25,72
+Ground to dust,5,6,137.3,307,38,109
+What 18 years needs,38,6,18.1,307,38,109
+Dhavalikar’s assumption,113,6,6.1,307,38,109
+Ground to dust,5,9,205.9,204,57,163
+What 18 years needs,38,9,27.1,204,57,163
+Dhavalikar’s assumption,113,9,9.1,204,57,163

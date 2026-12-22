@@ -130,6 +130,8 @@ details.grp summary { cursor: pointer; font: 600 12px var(--mono); letter-spacin
 .kind.maker { background: var(--indigo-s); color: var(--indigo); }
 .kind.reported { background: var(--sage-s); color: var(--sage); }
 .kind.ours { background: var(--ochre-s); color: #8a6115; }
+.kind.unknown { background: var(--terra-s); color: var(--terra); }
+.kind.calculated { background: var(--indigo-s); color: var(--indigo); }
 
 footer { border-top: 1px solid var(--line2); margin-top: 40px; padding: 18px 0; font-size: 12.5px; color: var(--muted); }
 footer .in { max-width: 1280px; margin: 0 auto; padding: 0 22px; }

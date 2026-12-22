@@ -3,29 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Methods &amp; Sources · Ellora Kailasa Quarry Audit</title>
-<meta name="description" content="Equations, basalt rock properties, chisel rates, and primary sources for the Ellora Kailasa Quarry Audit.">
+<title>Methods &amp; sources · Ellora Kailasa Quarry Audit</title>
+<meta name="description" content="How the rock volume was measured, what was assumed, what was corrected, and the sources.">
 <link rel="canonical" href="https://sanh2o.github.io/ellora-kailasa-quarry-audit/methods.html">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <header class="mast"><div class="in"></div></header>
 <main class="wrap doc">
-  <section class="hero">
-    <div class="kicker">Methods &amp; sources</div>
-    <h1>Equations &amp; parameter provenance</h1>
-    <p class="thesis">Every figure in this audit comes from <code>web/js/model.js</code> and <code>web/data/monuments.json</code>. Parameters tagged <span class="kind sourced">sourced</span> or <span class="kind reported">reported</span> come from published archaeological or geotechnical references; parameters tagged <span class="kind ours">ours</span> are explicit engineering assumptions you can vary in the calculator.</p>
-  </section>
-  <h2>Core equations</h2>
-  <div class="eq">V_excavated = L × W × ((d_front + d_rear)/2) × f_excavated × (1 − f_retained)
-M_tonnes    = V_excavated × ρ_basalt
-N_carvers   = (V_excavated / (years × workdays_yr)) / (chisel_cm3_hr × hours × shifts / 10⁶)
-Crowding    = N_carvers / ((bench_area_m2 / m2_per_worker) × shifts)
-T_min_years = Crowding × years</div>
-  <h2>Model parameters</h2>
-  <div class="tbl"><table><thead><tr><th>Key</th><th>Parameter</th><th class="n">Default</th><th class="n">Range</th><th>Kind</th><th>Basis</th></tr></thead><tbody id="param-rows"></tbody></table></div>
-  <h2>Primary sources</h2>
-  <div class="tbl"><table><thead><tr><th>Source</th><th>Coverage</th></tr></thead><tbody id="source-rows"></tbody></table></div>
+  <section class="hero"><h1>Methods and sources</h1></section>
+
+  <h2 id="correction">What was wrong in the first version</h2>
+  <ul>
+    <li><b>The cutting rate had no source.</b> We used 650 cm³ an hour, about 5 litres a day, and labelled it "sourced". We cannot trace it. It is close to what grinding granite with stone balls achieves, the slowest method. The result of at least 101 years followed directly from it.</li>
+    <li><b>The volume was too small.</b> It came from a wedge shape with two adjustment factors that had no source: 36,000 m³, or 103,000 tonnes. The scan gives 60,900 m³, or about 170,000 tonnes.</li>
+    <li><b>The limit of 242 carvers had no source.</b> It came from an assumed working floor of 1,450 m². We now work out the average from the volume and depth, which gives about 300.</li>
+    <li><b>The 400,000-tonne case was mislabelled.</b> The shape we drew for it holds only 267,000 tonnes.</li>
+    <li><b>Lalibela, Mamallapuram and Ajanta are withdrawn.</b> Their floor areas and adjustment factors had no checkable source either. So are the figures for iron and hauling.</li>
+  </ul>
+
+  <h2>How the volume was measured</h2>
+  <p>We took a public 3D scan of the temple and scaled it by matching six landmarks to the plan surveyed in 1880. The two agree to about 40 cm. We then drew a straight line between the two rims of the pit, row by row, to stand in for the original hillside, and measured the space below it. The real hillside may have been higher or lower. The scan sees only surfaces open to the sky, so halls and galleries cut into the walls, and the inside of the temple, are not counted. Nor is the forecourt, about 7,900 m³.</p>
+
+  <h2>The sum</h2>
+  <div class="eq">one carver's column = depth × floor per carver
+years              = column × 1000 / (litres a day × working days)
+average carvers    = rock removed / column</div>
+  <p>It counts only breaking rock. Hauling it away, fine carving and any pauses would add time.</p>
+
+  <h2>Numbers used</h2>
+  <div class="tbl"><table><thead><tr><th>Number</th><th class="n">Default</th><th>Standing</th><th>Basis</th></tr></thead><tbody id="param-rows"></tbody></table></div>
+  <h2>Cutting rates compared</h2>
+  <div class="tbl"><table><thead><tr><th>Rate</th><th class="n">Litres a day</th><th>Standing</th><th>Basis</th></tr></thead><tbody id="rate-rows"></tbody></table></div>
+  <h2>Sources</h2>
+  <div class="tbl"><table><thead><tr><th>Source</th><th>Used for</th></tr></thead><tbody id="source-rows"></tbody></table></div>
 </main>
 <footer><div class="in"></div></footer>
 <script type="module" src="js/methods.js"></script>

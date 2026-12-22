@@ -1,20 +1,23 @@
 # Ellora Kailasa Quarry Audit
 
-**Did artisans really carve 400,000 tonnes of basalt at Ellora's Kailasa Temple in 18 years?**
+**Could Ellora's Kailasa temple have been carved in 18 years?** Possible, but only if each carver broke about 38 litres (110 kg) of basalt every working day. No measured cutting rate for Ellora was found.
 
-An open engineering calculation audit comparing pit-volume geometry, Deccan basalt chisel rates, active-face worker crowding ceilings, spoil haulage, and forged iron consumption across five rock-cut benchmarks (`Ellora ASI prism`, `400k-tonne popular claim`, `Lalibela Bete Giyorgis`, `Mamallapuram Five Rathas`, and `Ajanta Vihara`).
+> **Correction, version 2:** the first version said at least 101 years. That relied on a cutting rate with no traceable source. See [CHANGELOG.md](CHANGELOG.md).
 
 Site: https://sanh2o.github.io/ellora-kailasa-quarry-audit/
 
-## Run & verify locally
+## Run and check
 
 ```bash
 node --test tests/*.test.mjs
+python3 scripts/build_data.py
 node scripts/results.mjs
 python3 scripts/qa_domain.py
 python3 -m http.server -d web 8000
 ```
 
+To repeat the volume measurement, download the scan from https://doi.org/10.5281/zenodo.10269303 (GSXNet, CC BY 4.0) and run `python3 scripts/measure_volume.py ellora.glb` (needs numpy and scipy).
+
 ## Licence
 
-Code: MIT. Text, figures, and derived tables: CC BY 4.0. See [`LICENSE`](LICENSE).
+Code: MIT. Text, figures and tables: CC BY 4.0. See [`LICENSE`](LICENSE).

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ellora Kailasa Quarry Audit · 400,000 Tonnes in 18 Years?</title>
-<meta name="description" content="Pit-volume geometry, hand chisel rates, active-face shoulder-room packing limits, and spoil haulage physics for Ellora Cave 16 Kailasa Temple and four rock-cut comparators.">
+<title>Ellora Kailasa Quarry Audit · Carved in 18 years?</title>
+<meta name="description" content="Could the Kailasa temple at Ellora have been carved in 18 years? A measured rock volume, and the daily work each carver would have needed to do.">
 <link rel="canonical" href="https://sanh2o.github.io/ellora-kailasa-quarry-audit/">
-<meta property="og:title" content="Ellora Kailasa Quarry Audit · 400,000 Tonnes in 18 Years?">
-<meta property="og:description" content="Testing popular rock-excavation tonnage and timeline claims against Deccan basalt density, chisel rates, and active-face worker packing limits.">
+<meta property="og:title" content="Could Ellora's Kailasa temple have been carved in 18 years?">
+<meta property="og:description" content="Possible, if each carver broke about 110 kg of rock a day. Corrected version, with the volume measured on a 3D scan.">
 <meta property="og:image" content="https://sanh2o.github.io/ellora-kailasa-quarry-audit/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/site.css">
@@ -16,35 +16,36 @@
 <header class="mast"><div class="in"></div></header>
 <main class="wrap">
   <section class="hero">
-    <div class="kicker">Open audit · rock-cut engineering · Ellora</div>
-    <h1>Could artisans carve 400,000 tonnes of basalt in 18 years?</h1>
-    <p class="thesis">Ellora's Cave 16 (Kailasa Temple) was carved top-down out of a vertical Deccan basalt scarp. Popular guides often cite <b>"400,000 tonnes in 18 years"</b>—a number that implies throwing thousands of workers at one quarry pit. This study checks both the pit geometry and the physical <b>shoulder-room ceiling</b> on an active rock face.</p>
-    <div class="callout">Adding more stonecutters only speeds up excavation until the active bench fills up. Beyond ~6 m² per artisan, extra workers collide rather than cut rock. Test any pit volume, chisel speed, or reign length in the <a href="calculator.html">calculator</a>.</div>
+    <h1>Could Ellora's Kailasa temple have been carved in 18 years?</h1>
+    <p class="thesis"><b>Possible, but only at a hard pace.</b> Each carver would have had to break about 38 litres of basalt, or 110 kg, every working day. That could work if the rock was split off in lumps. It could not if the rock was ground to dust. Nobody we know of has measured the real rate at Ellora.</p>
+    <div class="callout terra"><b>Correction.</b> The first version of this page said the work needed at least 101 years. That was wrong. It relied on a cutting rate we labelled as sourced but cannot trace to any source. It also put the rock removed at 103,000 tonnes; measured on a 3D scan, it is about 170,000. <a href="methods.html#correction">What changed</a></div>
   </section>
 
   <section>
     <div class="grid g2">
       <div class="card">
-        <h3>Excavated mass across five benchmarks</h3>
-        <p class="small">ASI wedge-prism reconstruction vs. the popular 400k-tonne claim and comparator rock-cut sites.</p>
-        <div id="mass-chart"></div>
+        <h3>Years to finish, by how fast one carver works</h3>
+        <p class="small">6 m² of floor per carver, 285 working days a year, 32.6 m deep.</p>
+        <div id="years-chart"></div>
       </div>
       <div class="card">
-        <h3>Physical crowding ratio (needed / max carvers)</h3>
-        <p class="small">Values above 1.0× exceed the number of stonecutters who can physically swing a hammer on the active face.</p>
-        <div id="crowd-chart"></div>
+        <h3>Rock removed from the open court</h3>
+        <p class="small">Thousand tonnes. The measured figure leaves out halls cut into the walls.</p>
+        <div id="mass-chart"></div>
       </div>
     </div>
   </section>
 
   <section>
-    <h2>Monuments &amp; reconstructions</h2>
-    <div id="cards" class="grid g3"></div>
+    <h2>Why more workers would not help</h2>
+    <p class="thesis">Give each carver enough floor to swing a hammer. Each one then has a column of rock to clear, from the hilltop down to the court, 32.6 m. Once the floor is full, nobody else fits. The time depends only on how fast one carver gets down their own column.</p>
   </section>
 
   <section>
-    <h2>What the calculations show</h2>
-    <div id="findings" class="grid g3"></div>
+    <h2>If our assumptions are off</h2>
+    <p class="thesis">Kilograms of rock each carver must break per day to finish in 18 years.</p>
+    <div class="tbl"><table id="sens"></table></div>
+    <p style="margin-top:16px"><a class="btn" href="calculator.html">Try your own numbers</a></p>
   </section>
 </main>
 <footer><div class="in"></div></footer>
